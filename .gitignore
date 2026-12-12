@@ -1,0 +1,13 @@
+# build artifacts
+build/
+gen/
+*.idsig
+# local toolchain
+sdk/
+jdk*/
+r8.jar
+cmdline-tools.zip
+jdk17.zip
+# signing material
+*.keystore
+*.jks

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TV Mouse</string>
+    <string name="svc_desc">D-pad pointer overlay for TVs without a touchscreen. Arrow keys move the pointer, OK clicks, MENU toggles mouse mode.</string>
+</resources>
